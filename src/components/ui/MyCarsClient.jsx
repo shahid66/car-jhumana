@@ -134,7 +134,7 @@ const MyCarsClient = ({ cars = [] }) => {
 
                 <button
                 onClick={() => setDeleteId(null)}
-                className="px-4 py-2 rounded-lg border border-[var(--border-color)]"
+                className="px-4 py-2 text-white rounded-lg border border-[var(--border-color)]"
                 >
                 Cancel
                 </button>
@@ -144,7 +144,7 @@ const MyCarsClient = ({ cars = [] }) => {
                     handleDelete(deleteId);
                     setDeleteId(null);
                 }}
-                className="px-4 py-2 rounded-lg bg-red-600 text-red-600"
+                className="px-4 py-2 rounded-lg bg-red-600 text-white"
                 >
                 Delete
                 </button>
